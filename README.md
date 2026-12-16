@@ -6,6 +6,8 @@
 
 ## 下载一个就够了
 
+**已经拿到抖音群里的 `life-mentor-skill.zip`？** 直接看下面的「第一次用」。群版有答题卡、完整题库、解读、五位顾问和可检索的书籍与访谈文字。想要 EPUB、PDF、预览图和网页存档，再下载第一份。
+
 | 你想怎么用 | 点击下载 |
 | --- | --- |
 | **从抖音群过来，找视频里的原版完整包** | **[下载完整包 · 96.1 MB](https://github.com/2578562306w/life-mentor-skill/releases/download/v1.1.0/life-mentor-full.zip)** |
